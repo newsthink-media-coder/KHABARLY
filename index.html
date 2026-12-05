@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Khabarly — भारत, बिहार, दुनिया, टेक्नोलॉजी और फैक्ट चेक की भरोसेमंद खबरें।">
+<meta name="theme-color" content="#101827">
+<title>Khabarly — खबरों की दुनिया, सबसे पहले और सबसे सटीक</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#" aria-label="Khabarly home"><span class="brand-mark">N</span><span>NEWS<span class="brand-think"> THINK</span><small>खबरों की दुनिया, सबसे पहले और सबसे सटीक</small></span></a>
+    <nav class="desktop-nav" aria-label="मुख्य मेन्यू"><a class="active" href="#latest">होम</a><a href="#india">भारत</a><a href="#bihar">बिहार</a><a href="#world">दुनिया</a><a href="#tech">टेक्नोलॉजी</a><a href="#factcheck">फैक्ट चेक</a></nav>
+    <div class="nav-actions"><button class="icon-btn" id="themeBtn" aria-label="थीम बदलें">◐</button><button class="menu-btn" id="menuBtn" aria-label="मेन्यू खोलें">☰</button></div>
+  </div>
+  <nav class="mobile-nav" id="mobileNav"><a href="#latest">होम</a><a href="#india">भारत</a><a href="#bihar">बिहार</a><a href="#world">दुनिया</a><a href="#tech">टेक्नोलॉजी</a><a href="#factcheck">फैक्ट चेक</a></nav>
+</header>
+<div class="breaking"><div class="wrap breaking-inner"><strong>ताज़ा अपडेट</strong><span class="pulse"></span><p>Khabarly पर आपका स्वागत है — खबरों के पीछे की बात भी समझिए।</p><span class="date" id="today"></span></div></div>
+<main class="wrap">
+  <section class="hero-grid">
+    <article class="hero-main">
+      <div class="hero-art"><span class="hero-tag">KHABARLY ORIGINAL</span><div class="hero-graphic"><span>NT</span><i>THE BIG PICTURE</i></div></div>
+      <div class="hero-copy"><div class="eyebrow">हमारा नज़रिया</div><h1>सिर्फ खबर नहीं,<br><em>उसकी पूरी तस्वीर।</em></h1><p>भारत, बिहार, दुनिया, टेक्नोलॉजी और फैक्ट चेक — तथ्यों के साथ, साफ़ भाषा में।</p><a class="primary-btn" href="#latest">ताज़ा खबरें पढ़ें <b>→</b></a></div>
+    </article>
+    <aside class="hero-side">
+      <div class="side-heading"><span>आज की खास बातें</span><span class="live-dot">● LIVE DESK</span></div>
+      <article class="brief"><span class="number">01</span><div><small>भारत</small><h3>देश की बड़ी खबरों को एक जगह समझें</h3><p>राष्ट्रीय घटनाक्रम और उनका असर।</p></div></article>
+      <article class="brief"><span class="number">02</span><div><small>बिहार</small><h3>अपने राज्य की खबरों से जुड़े रहें</h3><p>स्थानीय मुद्दे, विकास और जनजीवन।</p></div></article>
+      <article class="brief"><span class="number">03</span><div><small>फैक्ट चेक</small><h3>वायरल दावों की पड़ताल जरूरी है</h3><p>शेयर करने से पहले सच जानें।</p></div></article>
+      <div class="editor-note"><b>संपादकीय सिद्धांत</b><p>तथ्य पहले। राय और खबर अलग-अलग। गलती मिले तो सुधार स्पष्ट रूप से।</p></div>
+    </aside>
+  </section>
+  <section class="section-head" id="latest"><div><div class="eyebrow">अपडेट रहें</div><h2>लेटेस्ट स्टोरीज़</h2></div><div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="खबर खोजें..." aria-label="खबर खोजें"></div></section>
+  <div class="filters" id="filters"><button class="filter active" data-category="सभी">सभी खबरें</button><button class="filter" data-category="भारत">भारत</button><button class="filter" data-category="बिहार">बिहार</button><button class="filter" data-category="दुनिया">दुनिया</button><button class="filter" data-category="टेक्नोलॉजी">टेक्नोलॉजी</button><button class="filter" data-category="फैक्ट चेक">फैक्ट चेक</button><button class="filter" data-category="इतिहास">इतिहास</button></div>
+  <section class="content-grid"><div class="stories" id="stories"></div><aside class="sidebar"><div class="side-card newsletter"><span class="eyebrow">KHABARLY NEWSLETTER</span><h3>खबरों की समझ, सीधे आपके इनबॉक्स में।</h3><p>महत्वपूर्ण अपडेट पाने के लिए जुड़ें।</p><form id="subscribeForm"><input type="email" required placeholder="आपका ईमेल"><button>सब्सक्राइब करें</button></form><small id="subscribeMsg">यह डेमो फॉर्म है; ईमेल अभी सेव नहीं होता।</small></div><div class="side-card"><div class="side-heading"><b>लोकप्रिय विषय</b></div><div class="topic-list"><a href="#latest"># बिहार की खबरें</a><a href="#latest"># टेक्नोलॉजी</a><a href="#latest"># फैक्ट चेक</a><a href="#latest"># दुनिया</a><a href="#latest"># इतिहास</a></div></div><div class="ad-placeholder">विज्ञापन स्थान<br><small>भविष्य में विज्ञापन / पार्टनरशिप</small></div></aside></section>
+  <section class="about" id="factcheck"><div><div class="eyebrow">हम कौन हैं</div><h2>जिज्ञासा से शुरू,<br>तथ्यों पर खत्म।</h2></div><p>Khabarly का उद्देश्य है जटिल खबरों को सरल भाषा में समझाना। हम खबर, विश्लेषण और विचार के बीच स्पष्ट अंतर रखने का प्रयास करते हैं। किसी भी दावे को प्रकाशित करने से पहले विश्वसनीय स्रोतों से जांचना हमारी प्राथमिकता है।</p></section>
+</main>
+<footer><div class="wrap footer-inner"><a class="brand" href="#"><span class="brand-mark">N</span><span>NEWS<span class="brand-think"> THINK</span><small>खबरों की दुनिया, सबसे पहले और सबसे सटीक</small></span></a><div class="footer-links"><a href="#latest">ताज़ा खबरें</a><a href="#factcheck">हमारे बारे में</a><a href="mailto:hello@khabarly.example">संपर्क</a></div><small>© <span id="year"></span> Khabarly. सभी अधिकार सुरक्षित।</small></div></footer>
+<div class="modal" id="articleModal" aria-hidden="true"><div class="modal-panel"><button class="modal-close" id="modalClose" aria-label="बंद करें">×</button><div id="modalContent"></div></div></div>
+<script src="app.js"></script>
+</body></html>
